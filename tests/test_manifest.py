@@ -10,4 +10,4 @@ def test_feedparser_requirement_allows_home_assistant_updates() -> None:
     )
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
 
-    assert manifest["requirements"] == ["feedparser>=6.0.14"]
+    assert manifest["requirements"] == ["feedparser>=6.0.12"]
